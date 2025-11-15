@@ -1,0 +1,8 @@
+altgraph==0.17.2
+asgiref==3.10.0
+Django==4.2.26
+future==0.18.2
+macholib==1.15.2
+six==1.15.0
+sqlparse==0.5.3
+typing_extensions==4.15.0
